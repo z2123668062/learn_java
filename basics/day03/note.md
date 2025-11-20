@@ -446,11 +446,11 @@ import java.util.List;
 
 public class WildcardDemo {
 
-&#x20;   // 上限通配符：计算“数字类型List”的总和（支持Integer、Double等Number子类）
+ // 上限通配符：计算“数字类型List”的总和（支持Integer、Double等Number子类）
 
-&#x20;   public static double sum(List\<? extends Number> numberList) {
+public static double sum(List\<? extends Number> numberList) {
 
-&#x20;       double total = 0.0;
+double total = 0.0;
 
 &#x20;       for (Number num : numberList) {
 
